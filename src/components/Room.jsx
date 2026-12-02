@@ -1,18 +1,23 @@
+
 import Switch from "./Switch";
-import { useContext } from "react";
-import { LampadinaContext } from "../context/LampadinaCOntext";
+import Display from "./Display";
+import SwitchSecond from "./SwitchSecond";
+import DisplaySecond from "./DisplaySecond";
 
 function Room() {
-    const { isOn } =useContext(LampadinaContext);
     return (
-    <>
-        <h1>Stanza Smart</h1>
-        <Switch />
-<p>
-    {isOn ? "Lampadina Accesa 💡" : "Lampadina Spenta 🌑"}
-</p>
-    </>
-);
+        <>
+            <h1>Stanza Smart</h1>
+
+            <h2>Prima lampadina</h2>
+            <Switch />
+            <Display />
+
+            <h2>Seconda lampadina</h2>
+            <SwitchSecond />
+            <DisplaySecond />
+        </>
+    );
 }
 
 export default Room;

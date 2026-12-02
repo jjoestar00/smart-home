@@ -1,6 +1,6 @@
-import { LampadinaProvider } from "./context/LampadinaCOntext";
-import Room from "./components/Room";
 
+import { LampadinaProvider } from "./context/LampadinaContext";
+import Room from "./components/Room";
 
 function App() {
     return (
