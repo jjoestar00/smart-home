@@ -7,9 +7,10 @@ function DisplaySecond() {
     const { isOnSecond } = useContext(LampadinaContext);
 
     return (
-        <h3>
-            {isOnSecond ? "Accesa 💡" : "Spenta 🌑"}
-        </h3>
+        <p className={`lamp-status${isOnSecond ? " is-on" : ""}`} aria-live="polite">
+            <span className="status-indicator" aria-hidden="true" />
+            {isOnSecond ? "Accesa" : "Spenta"}
+        </p>
     );
 }
 

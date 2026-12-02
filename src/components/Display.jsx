@@ -7,9 +7,10 @@ function Display() {
     const { isOn } = useContext(LampadinaContext);
 
     return (
-        <h3>
-            {isOn ? "Accesa 💡" : "Spenta 🌑"}
-        </h3>
+        <p className={`lamp-status${isOn ? " is-on" : ""}`} aria-live="polite">
+            <span className="status-indicator" aria-hidden="true" />
+            {isOn ? "Accesa" : "Spenta"}
+        </p>
     );
 }
 

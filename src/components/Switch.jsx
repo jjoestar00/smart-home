@@ -7,8 +7,8 @@ function Switch() {
     const { isOn, setIsOn } = useContext(LampadinaContext);
 
     return (
-        <button onClick={() => setIsOn(!isOn)}>
-            Accendi / Spegni
+        <button className={`lamp-toggle${isOn ? " is-on" : ""}`} onClick={() => setIsOn(!isOn)} aria-pressed={isOn}>
+            {isOn ? "Spegni luce" : "Accendi luce"}
         </button>
     );
 }

@@ -1,4 +1,5 @@
 
+import "./App.css";
 import { LampadinaProvider } from "./context/LampadinaContext";
 import Room from "./components/Room";
 

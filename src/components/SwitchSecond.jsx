@@ -7,8 +7,8 @@ function SwitchSecond() {
     const { isOnSecond, setIsOnSecond } = useContext(LampadinaContext);
 
     return (
-        <button onClick={() => setIsOnSecond(!isOnSecond)}>
-            Accendi / Spegni seconda lampadina
+        <button className={`lamp-toggle${isOnSecond ? " is-on" : ""}`} onClick={() => setIsOnSecond(!isOnSecond)} aria-pressed={isOnSecond}>
+            {isOnSecond ? "Spegni luce" : "Accendi luce"}
         </button>
     );
 }
