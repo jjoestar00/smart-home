@@ -5,7 +5,7 @@ function Switch() {
     const { isOn, setIsOn } = useContext(LampadinaContext);
 
     return (
-        <button onClick={setIsOn(!isOn)}>
+        <button onClick={() => setIsOn(!isOn)}>
     Accendi / Spegni
 </button>
     );
